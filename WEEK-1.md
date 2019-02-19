@@ -1,3 +1,3 @@
-DataTypes 
-Operators 
-Loops
+* DataTypes 
+* Operators
+* Loops
